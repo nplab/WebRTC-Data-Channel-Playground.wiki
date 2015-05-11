@@ -20,4 +20,4 @@ Chrome will log file. For example `chrome_debug.log`
 `text2pcap -n -l 248 -D -t '%H:%M:%S.' sctp.log sctp.pcapng`
 
 ### 5. Wireshark
-Open `.pcapng` in Wireshark.
+Open `sctp.pcapng` in Wireshark.
