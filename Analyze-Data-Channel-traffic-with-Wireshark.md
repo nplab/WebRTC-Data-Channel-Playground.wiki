@@ -17,7 +17,7 @@ Chrome will log file. For example `chrome_debug.log`
 `grep SCTP_PACKET logfile > sctp.log`
 
 ### 4. text2pcap
-`Text2pcap -n -l 248 -D -t '%H:%M:%S.'sctp.log sctp.pcapng`
+`text2pcap -n -l 248 -D -t '%H:%M:%S.' sctp.log sctp.pcapng`
 
 ### 5. Wireshark
 Open `.pcapng` in Wireshark.
