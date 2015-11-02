@@ -14,10 +14,14 @@ Start Chrome with additional parameters: `--enable-logging --v=4`
 Chrome will log file. For example `chrome_debug.log`
 
 ### 3. Extract SCTP information from logfile
-`grep SCTP_PACKET logfile > sctp.log`
+```
+grep SCTP_PACKET logfile > sctp.log
+```
 
 ### 4. text2pcap
-`text2pcap -n -l 248 -D -t '%H:%M:%S.' sctp.log sctp.pcapng`
+```
+text2pcap -n -l 248 -D -t '%H:%M:%S.' sctp.log sctp.pcapng
+```
 
 ### 5. Wireshark
 Open `sctp.pcapng` in Wireshark.
