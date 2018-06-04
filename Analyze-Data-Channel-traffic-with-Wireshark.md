@@ -1,3 +1,8 @@
+# DEPRECATED PAGE, SEE [README](https://github.com/nplab/WebRTC-Data-Channel-Playground#trace-with-wireshark).
+
+***
+
+
 ### 1. Prerequisite
 Get [Wireshark](https://www.wireshark.org/) with [text2pcap](https://www.wireshark.org/docs/man-pages/text2pcap.html) (normally included).
 
@@ -25,3 +30,4 @@ text2pcap -n -l 248 -D -t '%H:%M:%S.' sctp.log sctp.pcapng
 
 ### 5. Wireshark
 Open `sctp.pcapng` in Wireshark.
+
